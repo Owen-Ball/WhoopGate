@@ -1,5 +1,7 @@
 MCU: attiny3226
+
 LEDs: 5V RGBW Strip. Common anode config
+
 Tubing: 3/8" ID 1/2" OD Polyethelene Tube
 
 
